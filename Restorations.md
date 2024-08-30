@@ -1,12 +1,12 @@
 # Dedicated Arcades
-# Uprights
+## Uprights
 * Tron
 * Defender
 
-# Cocktail
+## Cocktail
 * Galaxian
 
-# PCB
+## PCB
 * Galaxian
 * Pacman
 * Mrs. Pacman
